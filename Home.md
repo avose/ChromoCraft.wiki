@@ -2,7 +2,7 @@ Welcome to the ChromoCraft wiki!
 
 The following should be expanded upon in their own sections at some point:
 
-+ Gmes
++ Gems
 + Towers
 + Player Bag
 + Enemies
